@@ -3,7 +3,8 @@ param(
     [switch]$Clear,
     [switch]$Force,
     [switch]$Debug,
-    [switch]$Glzr
+    [switch]$Glzr,
+    [switch]$Nvim
 )
 
 $OldConfigs = Join-Path $PSScriptRoot 'old'
@@ -27,6 +28,10 @@ $WindowsConfigs = @(
 
 if ($Glzr) {
     $WindowsConfigs += '.glzr'
+}
+
+if ($Nvim) {
+    Copy-Item -Recurse -Force nvim $env:LOCALAPPDATA
 }
 
 function Write-DebugMsg {
@@ -142,4 +147,4 @@ if ($Force) {
     Remove-OldFiles
 }
 
-Push-Files
+

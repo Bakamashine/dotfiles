@@ -1,0 +1,5 @@
+require("config.lazy")
+require("config.options")
+require("setup.telescope")
+require("keymaps.telescope")
+require("keymaps.neotree")
