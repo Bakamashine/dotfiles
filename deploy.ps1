@@ -32,6 +32,7 @@ if ($Glzr) {
 
 if ($Nvim) {
     Copy-Item -Recurse -Force nvim $env:LOCALAPPDATA
+    Write-Host "Nvim plugins have copied"
 }
 
 function Write-DebugMsg {
