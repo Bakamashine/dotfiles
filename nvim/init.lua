@@ -12,6 +12,3 @@ require("keymaps.telescope")
 require("keymaps.neotree")
 require("keymaps.aerial")
 require("keymaps.lspsaga")
-
--- themes
-require("themes.vscode")
