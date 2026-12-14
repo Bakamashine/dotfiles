@@ -160,7 +160,7 @@ nnoremap <silent> <leader>x :x<CR>
 " Быстрая очистка подсветки поиска
 nnoremap <silent> <leader><space> :nohlsearch<CR>
 
-noremap <C-m> :make<BAR>copen<CR>
+"noremap <C-m> :make<BAR>copen<CR>
 
 " Отключаем синтаксис для очень больших файлов (>10MB)
 augroup LargeFile
