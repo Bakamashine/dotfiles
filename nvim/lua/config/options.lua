@@ -41,5 +41,3 @@ vim.opt.guicursor      = "a:blinkon0"
 vim.cmd.colorscheme("habamax")
 vim.cmd("syntax on")
 vim.cmd("filetype plugin indent on")
-
-vim.keymap.set({ "i", "c" }, "<C-l>", "<C-^>", { noremap = true, silent = true })
