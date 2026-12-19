@@ -36,7 +36,7 @@ vim.opt.swapfile       = false
 vim.opt.undofile       = false
 
 vim.opt.mouse          = "a"
-vim.opt.guicursor      = "a:blinkon0"
+-- vim.opt.guicursor      = "a:blinkon0"
 
 vim.cmd.colorscheme("habamax")
 vim.cmd("syntax on")
